@@ -1,0 +1,151 @@
+employee_id,first_name,age,monthly_salary_inr,years_of_experience,performance_score,projects_completed,weekly_work_hours,city,department,employment_type,joining_date,training_duration,is_active
+EMP5001,Aarav,33,41151,6.5,8,28,30,Pune,Sales,Contract,05/03/2024,41 days,False
+EMP5002,Sara,24,172047,31.4,6,19,35,Kolhapur,Engineering,Intern,04-07-2024,89 days,False
+EMP5003,Anaya,35,172691,13.2,3,5,30,Nashik,HR,Full-time,unknown,13 days,False
+EMP5004,Anaya,27,28051,28.0,8,8,20,Nashik,HR,Intern,09-09-2019,75 days,True
+EMP5005,Sara,36,149687,0.1,9,15,30,Navi Mumbai,Operations,Contract,2024-02-12,18 days,False
+EMP5006,Anaya,38,39728,27.6,6,13,20,Thane,Engineering,Contract,2025-09-27,70 days,no
+EMP5007,Sara,52,48212,10.4,10,28,30,Pune,Support,Full-time,10-25-2021,82 days,False
+EMP5008,Meera,49,100660,23.7,1,22,50,Kolhapur,Sales,Part-time,2025-04-22,14 days,True
+EMP5009,Anaya,26,153726,2.7,7,30,40,Navi Mumbai,Finance,Contract,04/05/2016,29 days,True
+EMP5010,Meera,47,112488,33.4,1,23,30,Pune,Support,Contract,not recorded,6 days,False
+EMP5011,Ishaan,45,₹45000,19.1,4,8,30,Navi Mumbai,Support,Contract,2018-04-28,87 days,True
+EMP5012,Sara,49,176526,34.2,3,15,50,Mumbai,Sales,Part-time,09/11/2018,64 days,True
+EMP5013,Kabir,33,148840,21.9,6,5,40,Kolhapur,Sales,Part-time,2016-09-27,41 days,True
+EMP5014,Kabir,60,93581,11.9,4,16,35,Mumbai,HR,Contract,10/09/2021,72 days,False
+EMP5015,Ishaan,23,132437,3 years,4,5,40,Navi Mumbai,Sales,Intern,2024-11-29,61 days,False
+EMP5016,Kabir,52,168961,17.4,4,27,50,Nagpur,Support,Part-time,08-03-2026,18 days,False
+EMP5017,Anaya,41,69695,20.2,5,19,30,Mumbai,Sales,Full-time,2022-02-19,60 days,True
+EMP5018,Ishaan,21,72081,1.9,3,0,50,Mumbai,Operations,Full-time,2024-15-40,37 days,1
+EMP5019,Sara,26,165841,22.0,5,19,50,Nashik,Operations,Intern,03-28-2018,78 days,0
+EMP5020,Rehan,25,42586,5.3,9,1,40,Thane,Engineering,Intern,05-06-2020,56 days,False
+EMP5021,Rehan,38,115927,21.4,7,0,50,Navi Mumbai,Support,Intern,08-19-2024,55 days,False
+EMP5022,Rehan,39,48118,15.4,5,19,30,Nashik,Finance,Full-time,02-25-2024,22 days,False
+EMP5023,Ishaan,48,138306,15.2,2,20,20,Navi Mumbai,Sales,Contract,01-23-2025,79 days,False
+EMP5024,Diya,25,101554,33.3,5,0,50,Pune,Finance,Contract,15/04/2019,71 days,True
+EMP5025,Rehan,26,131233,1.1,9,15,20,Kolhapur,Engineering,Full-time,06-02-2021,54 days,False
+EMP5026,Meera,49,151513,4.9,8,5,20,Nagpur,Finance,Full-time,2018-08-25,63 days,False
+EMP5027,Anaya,25,144049,18.8,10,0,30,Kolhapur,Finance,Full-time,17/07/2019,28 days,True
+EMP5028,Aarav,40,86530,31.4,9,7,35,Navi Mumbai,Sales,Part-time,05/10/2020,43 days,True
+EMP5029,Sara,49,172769,16.4,5,11,35,Thane,Support,Part-time,19/04/2016,70 days,False
+EMP5030,Kabir,26,126480,12.9,2,13,40,Nashik,Engineering,Contract,2016-07-01,63 days,True
+EMP5031,Rehan,26,25615,2.5,3,29,40,Thane,Support,Full-time,15/04/2022,N/A,False
+EMP5032,Sara,52,74487,11.2,2,22,35,Nagpur,Marketing,Intern,04/02/2024,78 days,False
+EMP5033,Aarav,57,129318,16.0,Excellent,10,35,Mumbai,Support,Intern,2026-01-26,40 days,False
+EMP5034,Sara,54,173080,0.8,4,2,30,Navi Mumbai,Operations,Part-time,04-01-2025,48 days,False
+EMP5035,Kabir,22,83843,N/A,10,24,35,Navi Mumbai,Support,Contract,10-25-2021,28 days,True
+EMP5036,Aarav,36,146306,19.2,4,28,45,Thane,Operations,Intern,01/05/2023,unknown,no
+EMP5037,Aarav,49,72337,23.6,2,22,50,Pune,Sales,Intern,20/08/2016,75 days,False
+EMP5038,Sara,38,71835,34.6,6,8,35,Pune,Support,Contract,2021-04-27,22 days,False
+EMP5039,Meera,not provided,18449,14.8,5,6,50,Thane,Engineering,Intern,09-17-2017,45 days,False
+EMP5040,Meera,30,Not disclosed,17.4,10,18,30,Mumbai,Finance,Part-time,15/03/2020,56 days,False
+EMP5041,Anaya,53,21446,11.1,9,23,40,Nagpur,HR,Intern,02-16-2023,40 days,True
+EMP5042,Rehan,43,169328,13.2,7,28,50,Nagpur,Sales,Contract,2018-07-16,70 days,False
+EMP5043,Rehan,24,76860,33.5,7,12,50,Mumbai,Operations,Contract,05-20-2024,26 days,False
+EMP5044,Sara,28,143711,14.0,6,0,50,Nashik,Engineering,Intern,12-06-2020,59 days,False
+EMP5045,Sara,28,23155,1.3,3,16,50,Pune,Marketing,Intern,2016-07-09,29 days,True
+EMP5046,Rehan,35,171242,22.9,7,13,35,Nashik,Engineering,Full-time,2022-11-10,86 days,True
+EMP5047,Rehan,30,93130,25.8,9,22,50,Navi Mumbai,Finance,Intern,04-03-2017,78 days,False
+EMP5048,Aarav,22,156050,13.4,8,16,40,Kolhapur,Operations,Intern,10-18-2018,51 days,False
+EMP5049,Sara,unknown,113992,32.2,4,26,20,Kolhapur,Finance,Intern,10-04-2023,65 days,False
+EMP5050,Rehan,39,46303,N/A,10,25,30,Kolhapur,HR,Contract,08/04/2025,90 days,False
+EMP5051,Ishaan,26,108380,21.0,Excellent,21,20,Nagpur,Engineering,Part-time,2016-01-28,12 days,True
+EMP5052,Aarav,29,101664,8.2,5,13,40,Mumbai,Sales,Intern,03-23-2016,43 days,False
+EMP5053,Kabir,38,44014,21.7,1,23,30,Nashik,Engineering,Contract,06-23-2019,8 days,yes
+EMP5054,Diya,46,29235,34.2,9,9,35,Thane,Marketing,Contract,2023-04-19,3 days,False
+EMP5055,Aarav,28,70526,28.2,6,1,40,Kolhapur,Marketing,Part-time,04-10-2021,36 days,False
+EMP5056,Aarav,22,18873,N/A,9,25,45,Nashik,Sales,Full-time,2021-11-16,42 days,False
+EMP5057,Aarav,30,63526,7.0,8,2,35,Nagpur,Marketing,Contract,07-21-2019,one month,True
+EMP5058,Kabir,31,108317,1.5,9,11,45,Kolhapur,Finance,Contract,2019-01-27,60 days,True
+EMP5059,Anaya,53,136188,12.2,5,1,45,Nashik,Marketing,Full-time,09-23-2018,51 days,True
+EMP5060,Aarav,58,87158,17.6,2,29,20,Navi Mumbai,Marketing,Intern,N/A,10 days,False
+EMP5061,Diya,49,51317,6.9,1,2,30,Nashik,Marketing,Full-time,2022-03-19,85 days,False
+EMP5062,Sara,43,126560,17.4,7,3,45,Nagpur,Engineering,Part-time,08-28-2019,17 days,True
+EMP5063,Kabir,58,102387,8.8,7,0,35,Nashik,HR,Intern,02-07-2017,45 days,False
+EMP5064,Ishaan,56,23730,34.8,3,20,35,Navi Mumbai,Support,Full-time,05-30-2022,81 days,False
+EMP5065,Meera,60,169927,0.2,9,28,30,Nagpur,HR,Intern,32/13/2022,67 days,False
+EMP5066,Meera,26,88585,6.7,7,30,20,Mumbai,HR,Contract,10-04-2021,81 days,True
+EMP5067,Meera,55,144630,19.6,8,24,30,Thane,Support,Part-time,03-14-2021,31 days,True
+EMP5068,Sara,58,36441,2.0,5,22,20,Nagpur,Support,Contract,28/03/2022,32 days,False
+EMP5069,Diya,53,35311,4.9,1,6,40,Thane,HR,Part-time,02/10/2022,89 days,False
+EMP5070,Meera,25,69782,17.9,3,14,50,Pune,Operations,Part-time,07-25-2017,10 days,False
+EMP5071,Kabir,56,75659,19.8,6,20,35,Navi Mumbai,Finance,Full-time,30/05/2024,56 days,True
+EMP5072,Anaya,43,39998,21.8,9,4,40,Navi Mumbai,HR,Full-time,10/02/2019,38 days,False
+EMP5073,Aarav,44,82135,14.9,9,19,50,Nagpur,Sales,Contract,04-28-2026,57 days,False
+EMP5074,Diya,57,71570,27.2,4,15,35,Mumbai,Marketing,Contract,2023-03-07,74 days,True
+EMP5075,Rehan,28,157938,19.6,9,12,30,Thane,HR,Part-time,2022-02-19,3 days,False
+EMP5076,Sara,34,104139,26.6,Excellent,0,30,Kolhapur,Marketing,Full-time,2025-12-15,5 days,True
+EMP5077,Ishaan,26,141173,24.6,4,0,35,Pune,Marketing,Part-time,19/02/2025,86 days,0
+EMP5078,Aarav,36,173589,15.0,6,17,30,Thane,Operations,Intern,19/03/2019,59 days,True
+EMP5079,Diya,27,175087,28.5,10,16,40,Thane,Engineering,Part-time,sometime in 2020,26 days,False
+EMP5080,Kabir,40,80748,12.9,1,21,40,Nagpur,Operations,Full-time,2021-04-02,68 days,True
+EMP5081,Meera,43,168702,10.7,6,1,50,Thane,Sales,Contract,07-29-2024,approx. 2 weeks,False
+EMP5082,Sara,58,126577,20.1,2,16,50,Thane,Engineering,Full-time,05/01/2018,12 days,True
+EMP5083,Sara,46,119791,29.1,10,15,35,Mumbai,Operations,Intern,2021-06-14,77 days,True
+EMP5084,Anaya,26,Not disclosed,4.5,Excellent,22,50,Kolhapur,HR,Intern,2017-09-27,43 days,True
+EMP5085,Diya,21,27924,14.0,2,30,20,Nagpur,Sales,Contract,2020-11-20,49 days,True
+EMP5086,Diya,33,65664,4.1,6,18,40,Mumbai,Finance,Intern,11-07-2019,5 days,False
+EMP5087,Diya,49,137055,7.7,4,7,45,Nagpur,Support,Contract,08-30-2017,35 days,False
+EMP5088,Aarav,56,145217,28.9,8,17,20,Navi Mumbai,Finance,Full-time,10-09-2025,60 days,True
+EMP5089,Meera,31,59581,2.5,8,29,20,Navi Mumbai,Finance,Full-time,25/06/2022,78 days,False
+EMP5090,Kabir,42,106654,1.9,5,8,50,Pune,HR,Intern,01-14-2019,47 days,True
+EMP5091,Ishaan,55,35955,4.3,1,8,35,Nashik,Operations,Intern,07-24-2019,32 days,False
+EMP5092,Anaya,58,65414,13.0,10,4,35,Thane,HR,Contract,29/12/2020,21 days,True
+EMP5093,Rehan,52,89168,16.2,2,23,30,Nagpur,HR,Full-time,26/04/2024,9 days,True
+EMP5094,Anaya,38,40660,6.5,6,27,45,Thane,Operations,Intern,05/10/2025,53 days,False
+EMP5095,Kabir,41,146102,15.0,10,5,30,Mumbai,Marketing,Intern,10-23-2019,56 days,False
+EMP5096,Aarav,44,174626,23.1,4,24,30,Mumbai,Marketing,Full-time,23/10/2023,59 days,False
+EMP5097,Diya,39,162864,24.9,4,9,30,Mumbai,HR,Full-time,2016-03-26,42 days,False
+EMP5098,Ishaan,47,86687,8.0,7,16,30,Pune,Sales,Part-time,2025-04-05,18 days,True
+EMP5099,Diya,33,94799,24.0,8,25,35,Kolhapur,Support,Part-time,10-17-2021,23 days,True
+EMP5100,Aarav,44,89326,23.7,9,13,50,Mumbai,Operations,Part-time,2025-01-19,52 days,True
+EMP5101,Diya,42,78369,21.9,3,20,20,Nashik,Marketing,Intern,12-28-2022,83 days,False
+EMP5102,Meera,50,42551,8.2,7,2,40,Navi Mumbai,HR,Contract,04-22-2019,40 days,1
+EMP5103,Meera,23,154488,21.5,3,14,35,Thane,Operations,Full-time,08/03/2021,34 days,False
+EMP5104,Rehan,41,118868,24.6,4,18,45,Thane,Marketing,Contract,2017-12-13,84 days,True
+EMP5105,Aarav,31,176360,10.7,N/A,15,35,Nashik,Operations,Part-time,2025-11-20,51 days,True
+EMP5106,Diya,31,114945,4.4,9,14,50,Thane,Operations,Part-time,16/07/2018,33 days,True
+EMP5107,Aarav,55,38250,22.8,5,26,30,Thane,Marketing,Full-time,20/12/2024,59 days,True
+EMP5108,Sara,51,146878,18.9,8,N/A,40,Pune,Finance,Contract,2020-10-13,31 days,True
+EMP5109,Anaya,31,133380,24.8,6,19,40,Mumbai,Support,Part-time,04-10-2025,56 days,True
+EMP5110,Diya,43,69687,1.6,9,26,45,Nashik,Marketing,Part-time,12-02-2025,three days,False
+EMP5111,Kabir,37,166796,26.9,9,6,20,Kolhapur,Marketing,Full-time,01-15-2019,34 days,True
+EMP5112,Aarav,45,174011,11.5,5,27,20,Kolhapur,Engineering,Part-time,07/04/2026,6 days,True
+EMP5113,Meera,29,89948,26.4,6,4,20,Nashik,Marketing,Part-time,2023-07-27,62 days,False
+EMP5114,Diya,37,151090,24.6,7,27,35,Nashik,Marketing,Full-time,2017-06-21,72 days,False
+EMP5115,Rehan,57,154699,5.2,3,none,20,Kolhapur,Sales,Full-time,05-17-2022,58 days,False
+EMP5116,Kabir,43,154539,26.6,4,7,40,Mumbai,Marketing,Intern,2025-07-15,78 days,True
+EMP5117,Ishaan,53,105590,34.3,3,23,40,Pune,Marketing,Full-time,2025-03-23,8 days,True
+EMP5118,Anaya,51,24306,15.3,1,0,45,Mumbai,Finance,Part-time,06-06-2021,24 days,False
+EMP5119,Ishaan,N/A,Not disclosed,17.8,9,8,20,Thane,Marketing,Part-time,12-17-2019,23 days,True
+EMP5120,Anaya,27,115777,29.9,1,18,50,Mumbai,Operations,Part-time,08/03/2023,73 days,True
+EMP5121,Anaya,21,106087,12.1,3,7,35,Thane,HR,Intern,09-19-2024,54 days,True
+EMP5122,Rehan,40,128239,0.7,1,6,35,Navi Mumbai,Finance,Intern,2025-03-10,23 days,False
+EMP5123,Kabir,51,75739,31.8,3,16,30,Pune,Engineering,Intern,01/05/2022,21 days,True
+EMP5124,Anaya,60,101722,10.2,10,1,35,Thane,Support,Full-time,08-17-2026,21 days,False
+EMP5125,Anaya,53,71903,34.0,2,17,30,Navi Mumbai,HR,Intern,2025-04-18,34 days,True
+EMP5126,Diya,37,21431,12.0,5,19,20,Nagpur,Sales,Part-time,22/09/2019,47 days,False
+EMP5127,Anaya,38,91722,16.2,3,26,40,Kolhapur,Operations,Contract,05/05/2019,10 days,True
+EMP5128,Sara,36,45119,19.9,10,none,30,Navi Mumbai,Support,Intern,12/01/2023,86 days,False
+EMP5129,Rehan,43,112132,0.3,9,18,45,Nagpur,Engineering,Contract,2025-12-06,40 days,False
+EMP5130,Anaya,32,18048,12.0,10,7,30,Pune,HR,Full-time,12/03/2023,82 days,False
+EMP5131,Sara,47,66358,18.3,6,21,30,Thane,Operations,Part-time,14/01/2018,15 days,False
+EMP5132,Diya,60,19777,18.5,9,4,35,Pune,Marketing,Contract,2024-04-29,87 days,False
+EMP5133,Aarav,35,148223,4.6,1,N/A,40,Thane,Marketing,Contract,30/12/2021,14 days,True
+EMP5134,Aarav,37,144384,6.9,4,15,45,Nagpur,Marketing,Intern,01-16-2021,59 days,False
+EMP5135,Ishaan,N/A,51565,19.1,9,8,30,Pune,HR,Intern,29/06/2018,39 days,True
+EMP5136,Sara,57,78135,24.6,8,11,30,Navi Mumbai,HR,Contract,04/11/2025,17 days,True
+EMP5137,Ishaan,23,91476,30.4,6,10,35,Mumbai,Engineering,Part-time,07-11-2018,1 days,False
+EMP5138,Sara,not provided,Not disclosed,32.9,4,4,30,Thane,Operations,Contract,04/04/2025,12 days,True
+EMP5139,Diya,52,124751,22.7,2,9,20,Mumbai,Support,Full-time,03-18-2026,45 days,yes
+EMP5140,Sara,24,35656,28.1,10,27,45,Kolhapur,Finance,Intern,03/02/2023,28 days,False
+EMP5141,Rehan,60,159686,26.3,6,14,45,Nagpur,Support,Part-time,13/09/2018,12 days,False
+EMP5142,Anaya,51,74313,8.7,3,none,50,Mumbai,HR,Contract,21/08/2017,79 days,True
+EMP5143,Anaya,42,176574,3.3,7,25,35,Kolhapur,HR,Part-time,2025-03-31,70 days,True
+EMP5144,Meera,30,42874,26.9,2,6,30,Nagpur,HR,Part-time,25/11/2021,44 days,True
+EMP5145,Kabir,42,28324,4.7,5,9,35,Mumbai,Engineering,Full-time,2018-01-15,89 days,False
+EMP5146,Aarav,23,179128,8.5,6,13,30,Nagpur,Support,Intern,24/05/2024,67 days,False
+EMP5147,Sara,34,40169,16.8,2,26,35,Nagpur,Marketing,Intern,2025-11-14,19 days,False
+EMP5148,Meera,28,123933,20.5,10,12,45,Kolhapur,Finance,Part-time,03-11-2016,30 days,False
+EMP5149,Anaya,30,73091,3 years,10,30,50,Navi Mumbai,Operations,Part-time,2019-07-28,68 days,False
+EMP5150,Anaya,52,111521,22.9,10,17,30,Nashik,Engineering,Intern,2023-07-13,10 days,False
