@@ -1,0 +1,145 @@
+employee_id,first_name,last_name,email,phone_number,age,city,department,employment_type,monthly_salary_inr,years_of_experience,joining_date
+EMP3022,Aarav,Shaikh,aarav.shaikh022@example.com,9572043470,49,Navi Mumbai,Sales,Full-time,162866,0.0,2018-02-14
+EMP4004,Anaya,Shah,anaya.shah035@example.com,9843918676,55,Pune,Sales,Full-time,141454,34.8,2021-12-19
+EMP3018,Vivaan,Khan,vivaan.khan018@example.com,9627394185,40,Nashik,Engineering,Full-time,58110,27.9,2017-03-11
+EMP3110,Ishaan,Kapoor,ishaan.kapoor110@example.com,9478422867,47,Thane,Marketing,Full-time,22287,2.7,2018-09-26
+EMP3083,Ishaan,Kapoor,ishaan.kapoor083@example.com,9270951680,40,Navi Mumbai,Sales,Contract,81483,33.0,2026-08-14
+EMP3041,Diya,Khan,diya.khan041@example.com,9334799392,55,Navi Mumbai,Engineering,Full-time,110011,20.4,2016-05-08
+EMP3015,Rehan,Desai,rehan.desai015@example.com,9162569438,52,Nashik,Finance,Full-time,160526,13.6,2022-04-01
+EMP3041,Diya,Khan,diya.khan041@example.com,9334799392,55,Navi Mumbai,Engineering,Full-time,110011,20.4,2016-05-08
+EMP3038,Vivaan,Shah,vivaan.shah038@example.com,9746475009,43,Pune,HR,Part-time,146931,6.0,2025-01-21
+EMP3059,Zoya,Desai,zoya.desai059@example.com,9913467190,29,Aurangabad,HR,Full-time,22011,0.1,2018-09-30
+EMP3030,Diya,Desai,diya.desai030@example.com,9375937781,34,Aurangabad,HR,Full-time,67929,0.3,2026-03-13
+EMP3095,Ishaan,Shaikh,ishaan.shaikh095@example.com,9708530082,37,Nashik,Marketing,Full-time,30764,5.2,2024-07-21
+EMP3033,Sara,Kulkarni,sara.kulkarni033@example.com,9775598056,50,Kolhapur,Engineering,Intern,80350,1.6,2016-05-29
+EMP3114,Diya,Patel,diya.patel114@example.com,9289973152,38,Nashik,Operations,Full-time,129262,0.6,2018-01-13
+EMP3081,Aarav,Joshi,aarav.joshi081@example.com,9195647325,30,Aurangabad,Marketing,Contract,165575,0.7,2019-03-30
+EMP3010,Ishaan,Rao,ishaan.rao010@example.com,9296733562,38,Mumbai,Sales,Full-time,44474,32.6,2021-10-28
+EMP3113,Kabir,Rao,kabir.rao113@example.com,9855913736,49,Mumbai,Engineering,Contract,119804,15.0,2017-09-07
+EMP3103,Ishaan,Patel,ishaan.patel103@example.com,9280698363,24,Navi Mumbai,Finance,Full-time,152601,0.0,2025-12-25
+EMP3085,Ishaan,Kapoor,ishaan.kapoor085@example.com,9643311848,56,Nashik,Finance,Full-time,139634,11.9,2024-09-19
+EMP3001,Vivaan,Khan,vivaan.khan001@example.com,9323413529,49,Nagpur,Marketing,Full-time,98318,4.6,2021-10-19
+EMP3026,Kabir,Shaikh,kabir.shaikh026@example.com,9451223088,45,Nagpur,HR,Full-time,174357,23.7,2019-10-06
+EMP3116,Vivaan,Patel,vivaan.patel116@example.com,9702179089,23,Nagpur,HR,Full-time,23282,22.7,2023-02-06
+EMP3020,Sara,Kulkarni,sara.kulkarni020@example.com,9491306664,41,Thane,Support,Full-time,170909,8.0,2024-02-13
+EMP3067,Ishaan,Kulkarni,ishaan.kulkarni067@example.com,9277654581,43,Mumbai,Marketing,Full-time,163659,23.8,2019-05-25
+EMP3023,Ishaan,Kapoor,ishaan.kapoor023@example.com,9285592324,37,Pune,Support,Part-time,68742,33.2,2024-02-23
+EMP3008,Zoya,Desai,zoya.desai008@example.com,9175024945,40,Mumbai,Finance,Part-time,25658,5.1,2021-01-16
+EMP4003,Kabir,Shaikh,kabir.shaikh026@example.com,9451223088,45,Thane,HR,Full-time,179587,23.7,2019-10-06
+EMP3069,Rehan,Mehta,rehan.mehta069@example.com,9757389356,26,Pune,Engineering,Full-time,177854,33.6,2026-02-02
+EMP3061,Aarav,Shaikh,aarav.shaikh061@example.com,9609241108,21,Nashik,HR,Full-time,108604,31.5,2022-07-12
+EMP3049,Aarav,Shaikh,aarav.shaikh049@example.com,9297144970,24,Kolhapur,Finance,Full-time,176177,3.3,2025-10-13
+EMP3079,Aarav,Rao,aarav.rao079@example.com,9439910048,50,Navi Mumbai,Engineering,Full-time,109460,23.4,2017-04-19
+EMP3053,Ishaan,Khan,ishaan.khan053@example.com,9450950839,50,Nashik,Support,Full-time,98345,3.0,2026-07-02
+EMP3078,Sara,Kapoor,sara.kapoor078@example.com,9964784589,25,Nashik,Marketing,Contract,38048,13.9,2026-06-27
+EMP3077,Rehan,Shah,rehan.shah077@example.com,9930951643,25,Mumbai,Sales,Full-time,20470,31.6,2017-07-13
+EMP3119,Ishaan,Kulkarni,ishaan.kulkarni119@example.com,9791283810,34,Pune,Finance,Contract,49326,26.3,2023-01-01
+EMP3050,Rehan,Shaikh,rehan.shaikh050@example.com,9817556759,27,Nagpur,Finance,Full-time,76631,33.8,2017-09-04
+EMP3075,Kabir,Desai,kabir.desai075@example.com,9535989045,41,Nashik,Finance,Full-time,103954,8.2,2026-08-05
+EMP3093,Vivaan,Joshi,vivaan.joshi093@example.com,9896963909,45,Kolhapur,Operations,Full-time,139345,31.1,2023-04-15
+EMP3112,Rehan,Khan,rehan.khan112@example.com,9638585130,37,Thane,Support,Full-time,154868,0.6,2023-05-23
+EMP3019,Diya,Desai,diya.desai019@example.com,9159910720,44,Kolhapur,Support,Full-time,20832,13.0,2023-12-05
+EMP3104,Zoya,Mehta,zoya.mehta104@example.com,9830321894,32,Kolhapur,Engineering,Full-time,107566,25.6,2022-09-21
+EMP3108,Meera,Kulkarni,meera.kulkarni108@example.com,9191993933,37,Nashik,Engineering,Contract,153312,1.0,2018-10-02
+EMP3120,Kabir,Desai,kabir.desai120@example.com,9321287864,41,Pune,Sales,Part-time,51491,15.9,2020-03-14
+EMP4012,Aarav,Shaikh,aarav.shaikh107@example.com,9640128219,44,Nashik,Engineering,Full-time,73562,30.5,2018-10-17
+EMP3088,Meera,Khan,meera.khan088@example.com,9443966112,58,Pune,Finance,Full-time,122557,27.4,2022-06-25
+EMP3096,Anaya,Desai,anaya.desai096@example.com,9300924510,21,Kolhapur,Finance,Full-time,163195,30.2,2019-11-03
+EMP3046,Diya,Rao,diya.rao046@example.com,9443217271,27,Nagpur,HR,Full-time,55068,21.7,2018-04-15
+EMP3059,Zoya,Desai,zoya.desai059@example.com,9913467190,29,Aurangabad,HR,Full-time,22011,0.1,2018-09-30
+EMP3014,Vivaan,Khan,vivaan.khan014@example.com,9239012364,54,Pune,Marketing,Full-time,75937,4.5,2022-09-01
+EMP3057,Anaya,Kulkarni,anaya.kulkarni057@example.com,9707655745,36,Aurangabad,Sales,Contract,148800,29.2,2019-04-20
+EMP3056,Meera,Rao,meera.rao056@example.com,9835958465,56,Aurangabad,Support,Full-time,64216,22.1,2018-01-30
+EMP3043,Sara,Kapoor,sara.kapoor043@example.com,9590398834,27,Navi Mumbai,Sales,Full-time,66577,23.7,2016-03-14
+EMP4006,Ishaan,Khan,ishaan.khan053@example.com,9450950839,50,Nagpur,Support,Full-time,101295,3.0,2026-07-02
+EMP3032,Diya,Joshi,diya.joshi032@example.com,9927944657,39,Mumbai,Support,Full-time,177673,8.5,2020-08-17
+EMP3005,Aarav,Desai,aarav.desai005@example.com,9410618294,29,Nagpur,HR,Full-time,173746,28.9,2017-04-03
+EMP3080,Rehan,Kulkarni,rehan.kulkarni080@example.com,9205548510,45,Nashik,Engineering,Full-time,132064,8.1,2022-11-26
+EMP3021,Diya,Kulkarni,diya.kulkarni021@example.com,9418229727,28,Mumbai,Marketing,Full-time,35204,9.4,2024-05-07
+EMP3070,Vivaan,Mehta,vivaan.mehta070@example.com,9681261100,24,Pune,Support,Contract,90291,4.3,2016-04-23
+EMP3102,Kabir,Rao,kabir.rao102@example.com,9570970387,36,Navi Mumbai,Support,Full-time,52700,0.7,2022-01-06
+EMP3086,Diya,Khan,diya.khan086@example.com,9112922669,58,Mumbai,Support,Full-time,149347,30.9,2026-05-24
+EMP3060,Aarav,Patel,aarav.patel060@example.com,9689241199,56,Nagpur,Sales,Full-time,49907,31.5,2022-10-10
+EMP3003,Sara,Shah,sara.shah003@example.com,9362453983,38,Navi Mumbai,Sales,Full-time,108272,6.5,2021-10-31
+EMP3094,Zoya,Rao,zoya.rao094@example.com,9614910651,39,Nashik,Marketing,Full-time,80270,22.1,2021-12-25
+EMP3077,Rehan,Shah,rehan.shah077@example.com,9930951643,25,Mumbai,Sales,Full-time,20470,31.6,2017-07-13
+EMP3099,Sara,Mehta,sara.mehta099@example.com,9499482800,32,Kolhapur,Support,Full-time,104301,1.9,2021-05-28
+EMP3007,Zoya,Desai,zoya.desai007@example.com,9884014102,37,Thane,Engineering,Full-time,26000,4.8,2023-03-09
+EMP3025,Vivaan,Kulkarni,vivaan.kulkarni025@example.com,9865913867,60,Kolhapur,HR,Full-time,26807,17.7,2018-11-05
+EMP4008,Ishaan,Khan,ishaan.khan071@example.com,9352140781,54,Nagpur,Finance,Full-time,140876,9.8,2018-01-30
+EMP3039,Kabir,Shaikh,kabir.shaikh039@example.com,9947273501,28,Mumbai,Sales,Full-time,179597,5.6,2017-11-29
+EMP3058,Vivaan,Mehta,vivaan.mehta058@example.com,9796469322,58,Navi Mumbai,Operations,Contract,24147,12.7,2020-12-13
+EMP3036,Meera,Kapoor,meera.kapoor036@example.com,9564453967,49,Aurangabad,HR,Full-time,110209,25.9,2016-11-19
+EMP3071,Ishaan,Khan,ishaan.khan071@example.com,9352140781,54,Nashik,Finance,Full-time,136773,9.8,2018-01-30
+EMP3055,Meera,Rao,meera.rao055@example.com,9335894518,28,Thane,Finance,Contract,69131,22.8,2016-02-03
+EMP3097,Zoya,Shah,zoya.shah097@example.com,9544044316,36,Nashik,Engineering,Full-time,119539,26.5,2019-10-11
+EMP3089,Sara,Desai,sara.desai089@example.com,9289900946,48,Pune,Finance,Full-time,19473,3.9,2019-05-10
+EMP3035,Anaya,Shah,anaya.shah035@example.com,9843918676,55,Mumbai,Sales,Full-time,137334,34.8,2021-12-19
+EMP3106,Diya,Patel,diya.patel106@example.com,9630748775,31,Navi Mumbai,Operations,Full-time,80514,2.8,2018-10-22
+EMP3065,Ishaan,Mehta,ishaan.mehta065@example.com,9290526740,38,Nashik,Operations,Full-time,139724,20.5,2026-07-10
+EMP3031,Kabir,Mehta,kabir.mehta031@example.com,9691396770,23,Thane,Marketing,Full-time,59799,32.2,2020-09-10
+EMP3024,Diya,Rao,diya.rao024@example.com,9959629013,50,Nagpur,Marketing,Contract,115341,25.9,2018-01-27
+EMP3009,Rehan,Joshi,rehan.joshi009@example.com,9947391582,32,Nagpur,Finance,Full-time,65045,30.1,2019-05-10
+EMP3118,Rehan,Desai,rehan.desai118@example.com,9296465589,46,Kolhapur,Support,Full-time,42942,14.8,2022-03-17
+EMP3052,Vivaan,Kapoor,vivaan.kapoor052@example.com,9723151639,28,Nagpur,Finance,Full-time,121639,15.4,2019-06-20
+EMP3092,Aarav,Rao,aarav.rao092@example.com,9344588386,38,Kolhapur,Sales,Full-time,125381,20.2,2025-07-30
+EMP3109,Vivaan,Shaikh,vivaan.shaikh109@example.com,9324233151,52,Nashik,Finance,Contract,150360,9.8,2019-02-08
+EMP3090,Diya,Shah,diya.shah090@example.com,9942056519,43,Navi Mumbai,Support,Full-time,179838,13.8,2025-06-23
+EMP3068,Zoya,Khan,zoya.khan068@example.com,9943125979,35,Aurangabad,Operations,Full-time,129369,3.8,2016-06-23
+EMP3050,Rehan,Shaikh,rehan.shaikh050@example.com,9817556759,27,Nagpur,Finance,Full-time,76631,33.8,2017-09-04
+EMP3006,Ishaan,Mehta,ishaan.mehta006@example.com,9431786714,43,Thane,Engineering,Intern,82103,13.6,2019-01-03
+EMP3027,Kabir,Kulkarni,kabir.kulkarni027@example.com,9412647670,34,Aurangabad,Sales,Full-time,48479,21.7,2025-11-11
+EMP3004,Meera,Shah,meera.shah004@example.com,9688404125,22,Nagpur,Finance,Full-time,44595,23.6,2019-10-19
+EMP3100,Rehan,Khan,rehan.khan100@example.com,9293528052,56,Kolhapur,Marketing,Full-time,140156,21.9,2026-07-28
+EMP4011,Ishaan,Patel,ishaan.patel098@example.com,9409688612,43,Navi Mumbai,Engineering,Contract,170426,24.0,2023-12-14
+EMP3014,Vivaan,Khan,vivaan.khan014@example.com,9239012364,54,Pune,Marketing,Full-time,75937,4.5,2022-09-01
+EMP3012,Aarav,Joshi,aarav.joshi012@example.com,9786689504,21,Aurangabad,Finance,Full-time,164888,24.0,2021-05-29
+EMP3048,Aarav,Khan,aarav.khan048@example.com,9964924108,40,Mumbai,Finance,Full-time,21336,3.7,2016-01-16
+EMP3087,Anaya,Rao,anaya.rao087@example.com,9934777185,57,Nashik,Marketing,Contract,165486,32.8,2026-06-15
+EMP3104,Zoya,Mehta,zoya.mehta104@example.com,9830321894,32,Kolhapur,Engineering,Full-time,107566,25.6,2022-09-21
+EMP3032,Diya,Joshi,diya.joshi032@example.com,9927944657,39,Mumbai,Support,Full-time,177673,8.5,2020-08-17
+EMP3073,Ishaan,Khan,ishaan.khan073@example.com,9380037858,21,Kolhapur,Engineering,Contract,32749,28.1,2020-07-30
+EMP3034,Sara,Mehta,sara.mehta034@example.com,9407567398,60,Nagpur,Sales,Intern,33898,26.6,2023-07-04
+EMP3037,Meera,Kapoor,meera.kapoor037@example.com,9433610318,52,Navi Mumbai,Support,Full-time,148765,32.4,2018-08-22
+EMP3023,Ishaan,Kapoor,ishaan.kapoor023@example.com,9285592324,37,Pune,Support,Part-time,68742,33.2,2024-02-23
+EMP3054,Aarav,Joshi,aarav.joshi054@example.com,9973664468,58,Pune,Finance,Full-time,127819,12.2,2023-08-29
+EMP4002,Vivaan,Khan,vivaan.khan017@example.com,9589933419,42,Aurangabad,Engineering,Full-time,175155,29.0,2017-07-01
+EMP3084,Anaya,Khan,anaya.khan084@example.com,9687799100,55,Nagpur,Marketing,Full-time,76824,22.6,2016-10-08
+EMP3082,Zoya,Desai,zoya.desai082@example.com,9340183205,32,Thane,Finance,Contract,96487,10.8,2019-01-03
+EMP3091,Kabir,Desai,kabir.desai091@example.com,9983107987,53,Pune,Sales,Full-time,101109,26.3,2024-03-15
+EMP3005,Aarav,Desai,aarav.desai005@example.com,9410618294,29,Nagpur,HR,Full-time,173746,28.9,2017-04-03
+EMP3045,Sara,Kapoor,sara.kapoor045@example.com,9991120892,32,Nagpur,Operations,Full-time,41510,25.2,2018-04-05
+EMP3011,Anaya,Kapoor,anaya.kapoor011@example.com,9530472300,47,Nashik,Finance,Full-time,169860,27.0,2022-04-18
+EMP3095,Ishaan,Shaikh,ishaan.shaikh095@example.com,9708530082,37,Nashik,Marketing,Full-time,30764,5.2,2024-07-21
+EMP3115,Anaya,Patel,anaya.patel115@example.com,9534112217,34,Pune,HR,Full-time,131691,13.4,2019-01-18
+EMP3098,Ishaan,Patel,ishaan.patel098@example.com,9409688612,43,Thane,Engineering,Contract,165463,24.0,2023-12-14
+EMP3062,Meera,Khan,meera.khan062@example.com,9659046778,57,Thane,HR,Contract,131101,33.3,2018-08-14
+EMP3029,Anaya,Mehta,anaya.mehta029@example.com,9873339136,51,Nashik,Sales,Full-time,18594,13.8,2024-11-03
+EMP3013,Diya,Shah,diya.shah013@example.com,9687040253,31,Nashik,Finance,Full-time,123186,11.6,2019-03-31
+EMP3042,Zoya,Kapoor,zoya.kapoor042@example.com,9723298164,45,Nashik,Sales,Full-time,44443,4.8,2018-10-19
+EMP3028,Sara,Rao,sara.rao028@example.com,9140578525,51,Kolhapur,Finance,Full-time,139391,11.7,2021-05-23
+EMP3074,Aarav,Kapoor,aarav.kapoor074@example.com,9846799624,41,Navi Mumbai,Engineering,Full-time,66927,15.0,2024-02-10
+EMP3076,Kabir,Kapoor,kabir.kapoor076@example.com,9181480088,51,Kolhapur,Finance,Full-time,152945,17.9,2020-05-27
+EMP3105,Diya,Kulkarni,diya.kulkarni105@example.com,9653190181,52,Nashik,Support,Full-time,80467,11.1,2025-06-30
+EMP3016,Diya,Kapoor,diya.kapoor016@example.com,9691641056,49,Nagpur,Sales,Part-time,114459,31.7,2021-02-01
+EMP3040,Diya,Mehta,diya.mehta040@example.com,9144093145,23,Kolhapur,Sales,Full-time,127519,22.7,2025-06-25
+EMP3064,Meera,Desai,meera.desai064@example.com,9802141053,33,Thane,Marketing,Full-time,123220,33.4,2016-05-30
+EMP3002,Kabir,Joshi,kabir.joshi002@example.com,9665213376,56,Mumbai,Finance,Part-time,137123,0.6,2021-12-24
+EMP3086,Diya,Khan,diya.khan086@example.com,9112922669,58,Mumbai,Support,Full-time,149347,30.9,2026-05-24
+EMP4001,Zoya,Desai,zoya.desai008@example.com,9175024945,40,Pune,Finance,Part-time,26427,5.1,2021-01-16
+EMP4010,Sara,Desai,sara.desai089@example.com,9289900946,48,Nashik,Finance,Full-time,20057,3.9,2019-05-10
+EMP3117,Rehan,Kapoor,rehan.kapoor117@example.com,9284210070,38,Nagpur,Support,Full-time,74166,28.7,2017-11-26
+EMP3063,Rehan,Desai,rehan.desai063@example.com,9705474839,30,Thane,Support,Contract,139416,20.9,2026-02-24
+EMP3051,Diya,Desai,diya.desai051@example.com,9224416955,34,Pune,HR,Full-time,86966,22.8,2021-01-06
+EMP4009,Rehan,Kulkarni,rehan.kulkarni080@example.com,9205548510,45,Nagpur,Engineering,Full-time,136025,8.1,2022-11-26
+EMP3047,Sara,Mehta,sara.mehta047@example.com,9756041654,45,Kolhapur,HR,Full-time,129527,29.5,2018-11-25
+EMP3044,Aarav,Shaikh,aarav.shaikh044@example.com,9540585954,57,Nashik,Finance,Contract,50933,0.4,2019-01-05
+EMP3111,Meera,Shah,meera.shah111@example.com,9530975658,51,Aurangabad,Engineering,Full-time,84111,13.3,2024-08-31
+EMP3101,Kabir,Desai,kabir.desai101@example.com,9636222619,46,Pune,Engineering,Full-time,177693,17.5,2016-10-28
+EMP3072,Zoya,Shah,zoya.shah072@example.com,9447884018,38,Kolhapur,Engineering,Full-time,106997,27.0,2019-10-18
+EMP3107,Aarav,Shaikh,aarav.shaikh107@example.com,9640128219,44,Pune,Engineering,Full-time,71420,30.5,2018-10-17
+EMP3066,Meera,Desai,meera.desai066@example.com,9853559941,33,Pune,Engineering,Full-time,139112,15.3,2018-11-28
+EMP3068,Zoya,Khan,zoya.khan068@example.com,9943125979,35,Aurangabad,Operations,Full-time,129369,3.8,2016-06-23
+EMP4005,Aarav,Shaikh,aarav.shaikh044@example.com,9540585954,57,Nagpur,Finance,Contract,52460,0.4,2019-01-05
+EMP3017,Vivaan,Khan,vivaan.khan017@example.com,9589933419,42,Kolhapur,Engineering,Full-time,170054,29.0,2017-07-01
+EMP4007,Meera,Khan,meera.khan062@example.com,9659046778,57,Navi Mumbai,HR,Contract,135034,33.3,2018-08-14
